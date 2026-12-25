@@ -1,0 +1,427 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#F8F1F5">
+    <meta name="description" content="A birthday scrapbook made with love for u ofc .">
+
+    <title>The Unofficial Siblinghood Archive — Birthday Edition</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/memories.css">
+</head>
+
+<body>
+
+<main class="archive-page">
+
+    <!-- 1. TOP NAVIGATION -->
+    <header class="archive-nav">
+        <a href="index.html" class="archive-logo">
+            <span>♡</span> THE ARCHIVE
+        </a>
+
+        <span class="archive-edition">
+            BIRTHDAY EDITION !!! 
+        </span>
+    </header>
+
+
+    <!-- 2. BIRTHDAY INTRODUCTION -->
+    <section class="memory-intro" id="beginning">
+
+        <p class="section-eyebrow">
+            TODAY IS ALL ABOUT YOU
+        </p>
+
+        <h1>
+            A little corner of the internet,<br>
+            <span>just for you.</span>
+        </h1>
+
+        <p class="intro-description">
+            Because one birthday post wasn't going to cut it.
+            You deserve your own little corner of the universe.
+        </p>
+
+        <p class="intro-handwritten">
+            Warning: proceed wit caution ♡
+        </p>
+
+        <a href="#gallery" class="scroll-link">
+            SCROLL THROUGH YOUR LITTLE GIFT ↓
+        </a>
+
+    </section>
+
+
+    <!-- 3. BIRTHDAY PHOTO SCRAPBOOK -->
+    <section class="archive-section gallery-section" id="gallery">
+
+        <div class="section-heading">
+
+            <p class="section-eyebrow">
+                A LITTLE COLLECTION OF YOU
+            </p>
+
+            <h2>Just being your lovely self.</h2>
+
+            <p>
+                A little camera roll appreciation post,
+                because honestly, look at you. ♡
+            </p>
+
+            <p class="gallery-handwritten">
+                certified main character energy ✨
+            </p>
+
+        </div>
+
+        <div class="scrapbook-gallery">
+
+            <article class="polaroid-card card-one">
+                <div class="gallery-photo">
+                    <img src="assets/images/photo-01.jpg"
+                         alt="Birthday girl's photograph"
+                         loading="lazy">
+                </div>
+                <p class="gallery-caption">pretty without even trying ♡</p>
+            </article>
+
+            <article class="polaroid-card card-two">
+                <div class="gallery-photo">
+                    <img src="assets/images/photo-02.jpg"
+                         alt="Birthday girl's photograph"
+                         loading="lazy">
+                </div>
+                <p class="gallery-caption">the main character.</p>
+            </article>
+
+            <article class="polaroid-card card-three">
+                <div class="gallery-photo">
+                    <img src="assets/images/photo-03.jpg"
+                         alt="Birthday girl's photograph"
+                         loading="lazy">
+                </div>
+                <p class="gallery-caption">a whole personality.</p>
+            </article>
+
+            <article class="polaroid-card card-four">
+                <div class="gallery-photo">
+                    <img src="assets/images/photo-04.jpg"
+                         alt="Birthday girl's photograph"
+                         loading="lazy">
+                </div>
+                <p class="gallery-caption">absolute chaos ♡</p>
+            </article>
+
+            <article class="polaroid-card card-five">
+                <div class="gallery-photo">
+                    <img src="assets/images/photo-05.jpg"
+                         alt="Birthday girl's photograph"
+                         loading="lazy">
+                </div>
+                <p class="gallery-caption">too iconic for words.</p>
+            </article>
+
+            <article class="polaroid-card card-six">
+                <div class="gallery-photo">
+                    <img src="assets/images/photo-06.jpg"
+                         alt="Birthday girl's photograph"
+                         loading="lazy">
+                </div>
+                <p class="gallery-caption">never change, idiot.</p>
+            </article>
+
+        </div>
+
+        <p class="gallery-footer-note">
+            well ofc u had to reset ur phn. ♡
+        </p>
+
+    </section>
+
+
+    <!-- 4. BIRTHDAY GIRL'S CHAOS TEST -->
+    <section class="archive-section game-section" id="chaos-test">
+
+        <div class="section-heading">
+
+            <p class="section-eyebrow">
+                A VERY IMPORTANT SCIENTIFIC TEST
+            </p>
+
+            <h2>The Birthday Girl's Chaos Test.</h2>
+
+            <p>
+                How well do you know yourself?
+                Let's find out. No cheating. Probably.
+            </p>
+
+            <p class="game-handwritten">
+                ofc i'll judge ♡
+            </p>
+
+        </div>
+
+        <div class="birthday-quiz" id="birthday-quiz">
+
+            <div class="quiz-topline">
+                <span id="question-counter">QUESTION 01 / 06</span>
+                <span>✦ THE CHAOS CHALLENGE ✦</span>
+            </div>
+
+            <div class="quiz-progress">
+                <div class="quiz-progress-fill" id="quiz-progress"></div>
+            </div>
+
+            <div class="quiz-content">
+
+                <p class="quiz-category" id="quiz-category">
+                    PERSONALITY CHECK
+                </p>
+
+                <h3 id="quiz-question">
+                    Loading a very important question...
+                </h3>
+
+                <div class="quiz-options" id="quiz-options">
+                    <!-- Quiz options will be generated using JavaScript -->
+                </div>
+
+                <p class="quiz-feedback" id="quiz-feedback" aria-live="polite">
+                </p>
+
+                <button type="button" class="quiz-next" id="quiz-next" hidden>
+                    NEXT QUESTION →
+                </button>
+
+            </div>
+
+            <div class="quiz-result" id="quiz-result" hidden>
+                <!-- Final quiz result will appear here -->
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- 5. APPRECIATION NOTES -->
+    
+<section class="archive-section appreciation-section" id="appreciation">
+
+    <div class="section-heading">
+        <p class="section-eyebrow">❣️ A VERY IMPORTANT CHALLENGE</p>
+
+        <h2>READY!!!</h2>
+
+        <p>Let's check your clicking speed, birthday gurl...</p>
+
+        <p class="game-handwritten">
+            no pressure. just your entire reputation at stake. 💀
+        </p>
+    </div>
+
+    <div class="gift-game" id="gift-game">
+
+        <div class="gift-game-header">
+            <p class="gift-score">
+                GIFTS CAUGHT: <span id="gift-score">0</span>
+            </p>
+
+            <p class="gift-timer" id="gift-status">
+                TIME: 15s
+            </p>
+        </div>
+
+        <div class="gift-game-arena" id="gift-arena">
+
+            <div class="gift-game-instructions" id="gift-instructions">
+                <span class="instruction-icon">🎁</span>
+
+                <h3>Think you have fast fingers?</h3>
+
+                <p>Click as many gifts as you can in 15 seconds!</p>
+
+                <button type="button" id="start-gift-game">
+                    START THE CHAOS →
+                </button>
+            </div>
+
+            <button
+                type="button"
+                class="gift-target"
+                id="gift-target"
+                aria-label="Click the gift"
+                hidden
+            >
+                🎁
+            </button>
+
+        </div>
+
+        <div class="gift-message" id="gift-message" aria-live="polite">
+            Your 15 seconds of fame await. ♡
+        </div>
+
+        <div class="gift-game-result" id="gift-result" hidden>
+            <!-- Final score and birthday title appear here -->
+        </div>
+
+    </div>
+
+</section>
+
+
+
+   
+<!-- 6. THE BIRTHDAY LETTER -->
+<section class="archive-section letter-section" id="birthday-letter">
+
+    <div class="section-heading">
+
+        <p class="section-eyebrow">A LITTLE SOMETHING FROM ME ♡</p>
+
+        <h2>Okay, jokes aside...</h2>
+
+        <p>
+            I don't say these things often, but you deserve to hear them.
+        </p>
+
+    </div>
+
+    <div class="personal-letter">
+
+        <div class="letter-paper">
+
+            <p class="letter-date">A LITTLE NOTE, JUST FOR YOU</p>
+
+            <p class="letter-greeting">
+                Hey, birthday girl! ♡
+            </p>
+
+            <div class="letter-body">
+                Hey, birthday girl!! ♡
+
+First of all, HAPPY BIRTHDAYYY!! 🎀
+
+Well, who would've thought that going for KVS Regionals (chess, of all things) would end up introducing me to a cwawzy sis ? Funny how some of the best people just show up unexpectedly, isn't it?
+
+I honestly didn't expect that random meeting to turn into this. From being practically strangers to having someone I can tease endlessly, annoy for absolutely no reason, and occasionally have actual conversations with quite an unexpected plot twist, I'd say.
+
+And before you get too emotional, no, this doesn't mean you've become any less annoying. You're still an absolute headache, and unfortunately, I'm not returning you... No refunds. 😭
+
+But jokes aside, I genuinely hope this year brings you all the happiness you deserve... I hope you get countless reasons to smile, achieve the things you've been working towards, meet wonderful people, and make memories that'll stay with you forever.
+
+And since your boards are coming up, ALL THE VERY BEST!! Give it your best shot, trust yourself, and don't let the pressure get to you. You've got this. Just remember to take breaks, sleep properly, and stop stressing over every little thing. And yes, I'm legally obligated to remind you that studying is important. Unfortunately. 💀
+
+I hope you never stop being yourself — the chaotic, occasionally irritating, genuinely wonderful person you are...
+
+We might not be siblings by blood, but I'm glad life gave me a sister in the most unexpected way... And regardless of where life takes us, I hope you always know that you've got someone cheering for you, rooting for you, and obviously annoying you along the way.
+
+Stay happy, stay healthy, keep smiling, and please develop some common sense this year. It's about time. 😭
+
+  Happy Birthday once again, idiot...
+
+
+            </div>
+
+            <p class="letter-signoff">
+                With love (and unlimited teasing),
+            </p>
+
+            <p class="letter-signature">
+                yk who ♡
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+
+<!-- 7. CANVA BIRTHDAY VIDEO -->
+<section class="archive-section canva-section" id="birthday-design">
+
+    <div class="section-heading">
+
+        <p class="section-eyebrow">A LITTLE SURPRISE FOR YOU ♡</p>
+
+        <h2>Made just for you.</h2>
+
+        <p>
+            Five seconds. A little something. All yours.
+        </p>
+
+    </div>
+
+    <div class="canva-video-frame">
+
+        <video
+            class="birthday-video"
+            autoplay
+            muted
+            loop
+            playsinline
+            preload="metadata"
+        >
+            <source src="assets/videos/birthday-design.mp4" type="video/mp4">
+            Your browser does not support this video.
+        </video>
+
+        <p class="video-caption">
+            just a little reminder of how special you are ♡
+        </p>
+
+    </div>
+
+</section>
+    <!-- THE MENACE GIF -->
+<section class="menace-section">
+    <p class="menace-caption">
+        the menace in ur natural habitat 💀
+    </p>
+
+    <div class="menace-gif-frame">
+        <img
+            src="https://media1.tenor.com/m/hYI49Fi4pWEAAAAd/crazy-dancing.gif"
+            alt="A chaotic dancing girl"
+            loading="lazy"
+        >
+    </div>
+</section>
+    <!-- 9. FOOTER -->
+    <footer class="archive-footer">
+
+        <p>
+            MADE WITH LOVE, LAUGHTER & QUESTIONABLE SIBLING BEHAVIOUR ♡
+        </p>
+
+        <a href="#beginning">BACK TO THE BEGINNING ↑</a>
+
+    </footer>
+
+</main>
+<!-- BACKGROUND BIRTHDAY MUSIC -->
+<audio id="birthday-audio" autoplay loop>
+    <source src="assets/music/count-on-me.mp3" type="audio/mpeg">
+</audio>
+
+<script src="js/memories.js"></script>
+
+</body>
+</html>

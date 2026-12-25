@@ -1,0 +1,227 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#F8F1F5">
+    <meta name="description" content="A little something special, made just for you.">
+
+    <title>The Unofficial Archive</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/hero.css">
+
+</head>
+
+<body>
+
+    
+<main class="hero">
+
+    <!-- Decorative background elements -->
+    <div class="hero-decorations" aria-hidden="true">
+        <span class="decoration star star-one">✦</span>
+        <span class="decoration star star-two">✧</span>
+        <span class="decoration heart heart-one">♡</span>
+        <span class="decoration star star-three">✦</span>
+        <span class="decoration heart heart-two">♥</span>
+    </div>
+
+
+    <!-- Main hero content -->
+    <section class="hero-content">
+
+        <div class="hero-text">
+
+            <p class="hero-eyebrow">
+                A LITTLE SOMETHING JUST FOR YOU
+            </p>
+
+            <h1>
+                Hey, Birthday Girl!
+            </h1>
+
+            <p class="hero-subtitle">
+                Another year older, still the same certified idiot.
+            </p>
+
+            <p class="hero-handwritten">
+                I made you a thing. Don't cry.
+            </p>
+
+            <button type="button" class="hero-cta" id="open-surprise">
+                OPEN YOUR SURPRISE
+                <span aria-hidden="true">↗</span>
+            </button>
+
+            <p class="hero-footnote">
+                made with questionable amounts of affection ♡
+            </p>
+
+        </div>
+
+
+        <!-- Scrapbook photograph -->
+        <div class="hero-visual">
+
+            <div class="polaroid">
+
+                <div class="polaroid-tape"></div>
+
+                <div class="polaroid-photo">
+                    <img
+                          src="assets/images/hero-photo.jpg"
+                         alt="A favourite photo of the birthday girl"
+                        class="hero-photo"
+                     >           
+                </div>
+
+                <p class="polaroid-caption">
+                    b'day girl ♡
+                </p>
+
+            </div>
+
+            <!-- Floating sticky note -->
+            <div class="sticky-note">
+                Absolute<br>procastinator! 
+                <span>♡</span>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Bottom decorative text -->
+    <div class="hero-bottom">
+        <span>AN UNOFFICIAL b'day DOCUMENT</span>
+        <span>♡</span>
+    </div>
+
+<!-- =================================
+     BIRTHDAY SURPRISE MODAL
+================================= -->
+
+<dialog class="birthday-modal" id="birthday-modal"
+        aria-labelledby="modal-title">
+
+    <div class="modal-content">
+
+        <!-- Close button -->
+        <button
+            type="button"
+            class="modal-close"
+            id="close-modal"
+            aria-label="Close birthday popup">
+            ×
+        </button>
+
+
+        <!-- Initial envelope screen -->
+        <div class="envelope-screen" id="envelope-screen">
+
+            <p class="modal-eyebrow">
+                A LITTLE BIRTHDAY MAGIC
+            </p>
+
+            <h2 id="modal-title">
+                A letter for you ♡
+            </h2>
+
+            <p class="modal-instruction">
+                Psst... you've got mail.
+                <br>
+                Go ahead, open it.
+            </p>
+
+
+            <!-- Clickable envelope -->
+            <button
+                type="button"
+                class="envelope-button"
+                id="open-envelope"
+                aria-label="Open your birthday letter"
+                aria-expanded="false">
+
+                <span class="envelope-back"></span>
+
+                <span class="envelope-letter"></span>
+
+                <span class="envelope-flap"></span>
+
+                <span class="envelope-front"></span>
+
+                <span class="envelope-heart">♡</span>
+
+            </button>
+
+            <p class="envelope-hint">
+                click the envelope to open ♡
+            </p>
+
+        </div>
+
+
+        <!-- Hidden birthday message -->
+        <div class="birthday-message" id="birthday-message"
+             hidden>
+
+            <span class="message-decoration">✦ ♡ ✦</span>
+
+            <p class="message-eyebrow">
+                DEAR PARTNER IN CRIME,
+            </p>
+
+            <h2>
+                Happy Birthday!
+            </h2>
+
+            <p class="message-text">
+                Another year of you being wonderfully chaotic,
+                ridiculously special and permanently stuck
+                with me.
+
+                <br><br>
+
+                I made this little corner of the internet
+                to celebrate you, us and all the memories
+                still waiting to happen.
+
+                <br><br>
+
+                Now stop being emotional and explore your gift.
+                ♡
+            </p>
+
+            <button
+                type="button"
+                class="lets-go-button"
+                id="lets-go">
+
+                LET'S GO
+                <span aria-hidden="true">→</span>
+
+            </button>
+
+        </div>
+
+    </div>
+
+</dialog>
+
+</main>
+
+
+    <script src="js/main.js"></script>
+</body>
+</html>

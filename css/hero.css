@@ -1,0 +1,1039 @@
+
+/* ========================================
+   THE UNOFFICIAL SISTERHOOD ARCHIVE
+   PAGE 1 — HERO DESIGN
+======================================== */
+
+
+/* 1. HERO CONTAINER */
+
+.hero {
+    position: relative;
+    min-height: 100svh;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    padding: 70px 9% 35px;
+
+    overflow: hidden;
+    isolation: isolate;
+}
+
+
+/* Subtle scrapbook paper texture */
+
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+
+    opacity: 0.22;
+    pointer-events: none;
+
+    background-image:
+        radial-gradient(#C5B2DC 0.7px, transparent 0.7px);
+
+    background-size: 18px 18px;
+}
+
+
+/* 2. MAIN LAYOUT */
+
+.hero-content {
+    width: 100%;
+    max-width: 1250px;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+
+    align-items: center;
+    gap: 70px;
+}
+
+
+/* 3. HERO TEXT */
+
+.hero-text {
+    position: relative;
+    z-index: 2;
+    max-width: 600px;
+}
+
+.hero-eyebrow {
+    display: inline-block;
+
+    margin-bottom: 25px;
+    padding: 8px 15px;
+
+    border: 1px solid rgba(145, 119, 173, 0.25);
+    border-radius: 30px;
+
+    color: var(--color-purple);
+
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+
+.hero-text h1 {
+    max-width: 650px;
+
+    color: var(--color-text);
+
+    font-size: clamp(3.2rem, 6.2vw, 5.8rem);
+    letter-spacing: -2.5px;
+
+    line-height: 1.08;
+}
+
+
+.hero-subtitle {
+    max-width: 430px;
+
+    margin-top: 25px;
+
+    font-size: 1.05rem;
+    line-height: 1.8;
+}
+
+
+.hero-handwritten {
+    margin-top: 22px;
+
+    color: var(--color-purple);
+
+    font-family: var(--font-handwritten);
+    font-size: 2rem;
+    font-weight: 600;
+
+    transform: rotate(-3deg);
+}
+
+
+/* 4. CTA BUTTON */
+
+.hero-cta {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+
+    margin-top: 38px;
+    padding: 17px 27px;
+
+    background: var(--color-purple);
+    color: white;
+
+    border: 1px solid transparent;
+    border-radius: 5px;
+
+    font-size: 0.76rem;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+
+    box-shadow: 0 8px 20px rgba(145, 119, 173, 0.2);
+
+    transition:
+        transform 0.3s ease,
+        background 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.hero-cta span {
+    font-size: 1.1rem;
+}
+
+.hero-cta:hover {
+    background: var(--color-text);
+
+    transform: translateY(-4px);
+
+    box-shadow: 0 12px 25px rgba(57, 49, 61, 0.18);
+}
+
+
+.hero-footnote {
+    margin-top: 20px;
+
+    font-size: 0.75rem;
+    letter-spacing: 0.3px;
+}
+
+
+/* 5. POLAROID AREA */
+
+.hero-visual {
+    position: relative;
+
+    min-height: 480px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.polaroid {
+    position: relative;
+
+    width: min(100%, 340px);
+
+    padding: 15px 15px 25px;
+
+    background: var(--color-paper);
+
+    box-shadow:
+        0 15px 40px rgba(57, 49, 61, 0.13),
+        0 2px 5px rgba(57, 49, 61, 0.05);
+
+    transform: rotate(5deg);
+
+    transition: transform 0.4s ease;
+}
+
+.polaroid:hover {
+    transform: rotate(1deg) translateY(-8px);
+}
+
+
+/* Photograph placeholder */
+
+.polaroid-photo {
+    aspect-ratio: 4 / 4.6;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 20px;
+
+    background:
+        linear-gradient(
+            145deg,
+            #E8DDF0,
+            #F5DCE5,
+            #F1E3AE
+        );
+}
+
+.photo-placeholder {
+    max-width: 180px;
+
+    color: rgba(57, 49, 61, 0.65);
+
+    font-size: 0.65rem;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+
+    text-align: center;
+    line-height: 1.8;
+}
+
+
+.polaroid-caption {
+    margin-top: 18px;
+
+    color: var(--color-text);
+
+    font-family: var(--font-handwritten);
+    font-size: 1.65rem;
+
+    text-align: center;
+}
+
+
+/* 6. WASHI TAPE */
+
+.polaroid-tape {
+    position: absolute;
+    z-index: 2;
+
+    top: -17px;
+    left: 50%;
+
+    width: 100px;
+    height: 32px;
+
+    background: rgba(237, 197, 210, 0.78);
+
+    transform: translateX(-50%) rotate(-4deg);
+
+    clip-path: polygon(
+        0 8%,
+        100% 0,
+        96% 92%,
+        4% 100%
+    );
+}
+
+
+/* 7. STICKY NOTE */
+
+.sticky-note {
+    position: absolute;
+
+    right: -25px;
+    bottom: 35px;
+
+    width: 145px;
+    min-height: 125px;
+
+    padding: 20px 12px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    background: var(--color-butter);
+
+    color: var(--color-text);
+
+    font-family: var(--font-handwritten);
+    font-size: 1.55rem;
+    font-weight: 600;
+
+    line-height: 1.2;
+    text-align: center;
+
+    box-shadow: var(--shadow-soft);
+
+    transform: rotate(8deg);
+
+    transition: transform 0.3s ease;
+}
+
+.sticky-note:hover {
+    transform: rotate(2deg) scale(1.05);
+}
+
+.sticky-note span {
+    margin-top: 5px;
+    font-size: 1.2rem;
+}
+
+
+/* 8. FLOATING DECORATIONS */
+
+.hero-decorations {
+    position: absolute;
+    inset: 0;
+
+    overflow: hidden;
+    pointer-events: none;
+
+    z-index: -1;
+}
+
+.decoration {
+    position: absolute;
+
+    color: var(--color-purple);
+
+    user-select: none;
+
+    animation: float 5s ease-in-out infinite;
+}
+
+.star-one {
+    top: 14%;
+    left: 8%;
+    font-size: 2rem;
+}
+
+.star-two {
+    top: 25%;
+    right: 9%;
+    font-size: 1.7rem;
+
+    animation-delay: -2s;
+}
+
+.star-three {
+    bottom: 18%;
+    left: 46%;
+    font-size: 1.3rem;
+
+    animation-delay: -3s;
+}
+
+.heart-one {
+    top: 68%;
+    left: 7%;
+
+    color: var(--color-blush);
+    font-size: 2.2rem;
+
+    animation-delay: -1s;
+}
+
+.heart-two {
+    top: 15%;
+    left: 49%;
+
+    color: var(--color-blush);
+    font-size: 1.3rem;
+
+    animation-delay: -2.5s;
+}
+
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0) rotate(0deg);
+    }
+
+    50% {
+        transform: translateY(-12px) rotate(8deg);
+    }
+}
+
+
+/* 9. BOTTOM FOOTER */
+
+.hero-bottom {
+    width: 100%;
+    max-width: 1250px;
+
+    margin: 45px auto 0;
+
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+
+    color: var(--color-muted);
+
+    font-size: 0.62rem;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+}
+
+
+/* 10. TABLET RESPONSIVENESS */
+
+@media (max-width: 900px) {
+
+    .hero {
+        padding: 60px 6% 30px;
+    }
+
+    .hero-content {
+        gap: 35px;
+    }
+
+    .hero-visual {
+        min-height: 400px;
+    }
+
+    .polaroid {
+        max-width: 290px;
+    }
+
+    .sticky-note {
+        right: -10px;
+    }
+
+}
+
+
+/* 11. MOBILE RESPONSIVENESS */
+
+@media (max-width: 650px) {
+
+    .hero {
+        min-height: 100svh;
+
+        padding: 65px 22px 25px;
+    }
+
+    .hero-content {
+        grid-template-columns: 1fr;
+        gap: 25px;
+
+        text-align: center;
+    }
+
+    .hero-text {
+        margin: auto;
+    }
+
+    .hero-eyebrow {
+        margin-bottom: 20px;
+
+        font-size: 0.62rem;
+    }
+
+    .hero-text h1 {
+        font-size: clamp(2.8rem, 11vw, 4rem);
+        letter-spacing: -1.5px;
+    }
+
+    .hero-subtitle {
+        margin: 17px auto 0;
+
+        max-width: 340px;
+
+        font-size: 0.9rem;
+    }
+
+    .hero-handwritten {
+        margin-top: 16px;
+        font-size: 1.75rem;
+    }
+
+    .hero-cta {
+        margin-top: 25px;
+        padding: 15px 22px;
+
+        font-size: 0.7rem;
+    }
+
+    .hero-footnote {
+        margin-top: 14px;
+        font-size: 0.68rem;
+    }
+
+    .hero-visual {
+        width: 100%;
+        min-height: 340px;
+
+        margin: 5px auto 0;
+    }
+
+    .polaroid {
+        width: min(72vw, 260px);
+        padding: 11px 11px 19px;
+    }
+
+    .polaroid-caption {
+        margin-top: 13px;
+        font-size: 1.4rem;
+    }
+
+    .sticky-note {
+        right: 2%;
+        bottom: 10px;
+
+        width: 112px;
+        min-height: 100px;
+
+        padding: 12px 8px;
+
+        font-size: 1.3rem;
+    }
+
+    .hero-bottom {
+        margin-top: 25px;
+
+        flex-direction: column;
+        align-items: center;
+
+        gap: 8px;
+
+        font-size: 0.53rem;
+        text-align: center;
+    }
+
+    .star-one {
+        top: 8%;
+        left: 5%;
+    }
+
+    .star-two {
+        top: 32%;
+        right: 4%;
+    }
+
+    .star-three {
+        bottom: 12%;
+        left: 10%;
+    }
+
+    .heart-one {
+        top: 55%;
+        left: 3%;
+    }
+
+    .heart-two {
+        top: 10%;
+        left: auto;
+        right: 15%;
+    }
+
+}
+
+
+/* 12. REDUCED MOTION ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+    }
+
+}
+
+
+/* ========================================
+   STEP 4 — BIRTHDAY POPUP & ENVELOPE
+======================================== */
+
+
+/* 1. MODAL BACKDROP */
+
+.birthday-modal {
+    width: min(92%, 560px);
+    max-width: 560px;
+
+    max-height: 90svh;
+    overflow-y: auto;
+
+    margin: auto;
+    padding: 0;
+
+    border: 1px solid rgba(145, 119, 173, 0.2);
+    border-radius: 24px;
+
+    background: var(--color-paper);
+    color: var(--color-text);
+
+    box-shadow: 0 25px 80px rgba(57, 49, 61, 0.2);
+}
+
+.birthday-modal::backdrop {
+    background: rgba(57, 49, 61, 0.55);
+    backdrop-filter: blur(7px);
+}
+
+.birthday-modal[open] {
+    animation: modal-appear 0.4s ease both;
+}
+
+@keyframes modal-appear {
+    from {
+        opacity: 0;
+        transform: translateY(20px) scale(0.96);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+
+/* 2. MODAL CONTENT */
+
+.modal-content {
+    position: relative;
+
+    min-height: 470px;
+    padding: 55px 35px 40px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+
+    background:
+        radial-gradient(
+            circle at top left,
+            rgba(237, 197, 210, 0.25),
+            transparent 45%
+        ),
+        var(--color-paper);
+}
+
+
+/* Close button */
+
+.modal-close {
+    position: absolute;
+    top: 17px;
+    right: 20px;
+
+    width: 35px;
+    height: 35px;
+
+    display: grid;
+    place-items: center;
+
+    border: none;
+    border-radius: 50%;
+
+    background: rgba(197, 178, 220, 0.2);
+    color: var(--color-purple);
+
+    font-size: 1.5rem;
+
+    transition: background 0.25s ease;
+}
+
+.modal-close:hover {
+    background: var(--color-blush);
+}
+
+
+/* 3. ENVELOPE INTRODUCTION */
+
+.envelope-screen {
+    width: 100%;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.modal-eyebrow,
+.message-eyebrow {
+    color: var(--color-purple);
+
+    font-size: 0.65rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.envelope-screen h2,
+.birthday-message h2 {
+    margin-top: 12px;
+
+    font-family: var(--font-heading);
+    font-size: 2.1rem;
+    font-weight: 500;
+}
+
+.modal-instruction {
+    margin-top: 12px;
+
+    font-size: 0.9rem;
+    line-height: 1.8;
+}
+
+
+/* 4. ENVELOPE */
+
+.envelope-button {
+    position: relative;
+
+    width: 220px;
+    height: 145px;
+
+    margin-top: 45px;
+
+    border: none;
+    background: transparent;
+
+    cursor: pointer;
+
+    perspective: 800px;
+}
+
+
+/* Envelope base */
+
+.envelope-back {
+    position: absolute;
+    inset: 0;
+
+    z-index: 1;
+
+    background: #C5B2DC;
+
+    border-radius: 5px;
+
+    box-shadow: 0 12px 25px rgba(57, 49, 61, 0.13);
+}
+
+
+/* Letter inside envelope */
+
+.envelope-letter {
+    position: absolute;
+
+    left: 12px;
+    right: 12px;
+    bottom: 5px;
+
+    height: 115px;
+
+    z-index: 2;
+
+    background: #FFFDF9;
+
+    border-radius: 4px;
+
+    box-shadow: 0 2px 8px rgba(57, 49, 61, 0.08);
+
+    transition:
+        transform 0.8s cubic-bezier(0.2, 0.8, 0.2, 1),
+        opacity 0.5s ease;
+}
+
+
+/* Envelope front pocket */
+
+.envelope-front {
+    position: absolute;
+    inset: 0;
+
+    z-index: 4;
+
+    background: #EDC5D2;
+
+    clip-path: polygon(
+        0 0,
+        50% 57%,
+        100% 0,
+        100% 100%,
+        0 100%
+    );
+}
+
+
+/* Envelope folding flap */
+
+.envelope-flap {
+    position: absolute;
+    inset: 0;
+
+    z-index: 5;
+
+    background: #D7C7E7;
+
+    clip-path: polygon(
+        0 0,
+        100% 0,
+        50% 62%
+    );
+
+    transform-origin: top center;
+
+    transition:
+        transform 0.7s ease,
+        opacity 0.4s ease;
+}
+
+
+/* Heart seal */
+
+.envelope-heart {
+    position: absolute;
+
+    z-index: 6;
+
+    top: 56px;
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    color: #9177AD;
+
+    font-size: 2rem;
+
+    transition:
+        opacity 0.3s ease,
+        transform 0.4s ease;
+}
+
+
+/* Envelope hover */
+
+.envelope-button:not(.is-open):hover {
+    transform: translateY(-5px);
+}
+
+.envelope-button {
+    transition: transform 0.3s ease;
+}
+
+
+/* 5. ENVELOPE OPEN ANIMATION */
+
+.envelope-button.is-open .envelope-flap {
+    transform: rotateX(180deg);
+    opacity: 0;
+}
+
+.envelope-button.is-open .envelope-letter {
+    transform: translateY(-95px);
+}
+
+.envelope-button.is-open .envelope-heart {
+    opacity: 0;
+    transform: translateX(-50%) scale(0.4);
+}
+
+
+/* Envelope hint */
+
+.envelope-hint {
+    margin-top: 30px;
+
+    color: var(--color-muted);
+
+    font-family: var(--font-handwritten);
+    font-size: 1.35rem;
+}
+
+
+/* 6. BIRTHDAY MESSAGE */
+
+.birthday-message {
+    width: 100%;
+
+    animation: message-appear 0.8s ease both;
+}
+
+.birthday-message[hidden] {
+    display: none;
+}
+
+@keyframes message-appear {
+    from {
+        opacity: 0;
+        transform: translateY(18px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.message-decoration {
+    display: block;
+
+    color: var(--color-blush);
+
+    font-size: 2rem;
+    letter-spacing: 12px;
+}
+
+.birthday-message h2 {
+    color: var(--color-purple);
+    font-size: 2.6rem;
+}
+
+.message-text {
+    max-width: 390px;
+
+    margin: 22px auto;
+
+    color: var(--color-muted);
+
+    font-size: 0.9rem;
+    line-height: 1.9;
+}
+
+
+/* 7. LET'S GO BUTTON */
+
+.lets-go-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+
+    margin-top: 15px;
+    padding: 15px 28px;
+
+    border: none;
+    border-radius: 5px;
+
+    background: var(--color-purple);
+    color: white;
+
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+
+    box-shadow: 0 7px 18px rgba(145, 119, 173, 0.2);
+
+    transition:
+        transform 0.3s ease,
+        background 0.3s ease;
+}
+
+.lets-go-button:hover {
+    background: var(--color-text);
+    transform: translateY(-3px);
+}
+
+
+/* 8. MOBILE RESPONSIVENESS */
+
+@media (max-width: 600px) {
+
+    .birthday-modal {
+        width: calc(100% - 30px);
+        border-radius: 20px;
+    }
+
+    .modal-content {
+        min-height: 440px;
+        padding: 55px 22px 30px;
+    }
+
+    .envelope-screen h2 {
+        font-size: 1.8rem;
+    }
+
+    .birthday-message h2 {
+        font-size: 2.2rem;
+    }
+
+    .message-text {
+        font-size: 0.84rem;
+    }
+
+    .envelope-button {
+        width: 200px;
+        height: 132px;
+    }
+
+}
+
+
+/* 9. REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .birthday-modal,
+    .birthday-message,
+    .envelope-button,
+    .envelope-flap,
+    .envelope-letter,
+    .envelope-heart {
+        animation: none !important;
+        transition: none !important;
+    }
+
+}
+
+
+.polaroid-photo {
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    overflow: hidden;
+    border-radius: 2px;
+    background: #F0E8F4;
+}
+
+.hero-photo {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: center;
+}
